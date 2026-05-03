@@ -1,0 +1,102 @@
+.page { display: flex; flex-direction: column; gap: 2rem; animation: fadeIn 0.5s ease-out; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.welcome { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+.title { font-size: 28px; font-weight: 600; color: var(--text); letter-spacing: -0.02em; }
+.date { font-size: 14px; color: var(--text2); margin-top: 4px; text-transform: capitalize; font-weight: 500; }
+
+.aiBtn {
+  padding: 12px 24px; font-size: 14px; font-weight: 600;
+  background: var(--green); color: #fff; border: none;
+  border-radius: var(--radius-md); transition: all .2s;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
+}
+.aiBtn:hover { background: var(--green-dark); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3); }
+
+.statsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.statCard {
+  background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg); padding: 1.25rem 1.5rem;
+  transition: all .2s;
+}
+.statCard:hover { background: rgba(255, 255, 255, 0.05); border-color: rgba(255, 255, 255, 0.1); transform: translateY(-2px); }
+.statLabel { font-size: 13px; color: var(--text2); margin-bottom: 8px; font-weight: 500; }
+.statVal { font-size: 28px; font-weight: 700; color: var(--text); letter-spacing: -0.02em; }
+.statSub { font-size: 12px; margin-top: 6px; font-weight: 500; }
+.green { color: var(--green); }
+.amber { color: var(--amber); }
+.red { color: var(--red); }
+
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; margin-top: 1rem; }
+.sectionTitle { font-size: 20px; font-weight: 600; color: var(--text); }
+.sectionCount { font-size: 12px; color: var(--text); background: rgba(255,255,255,0.1); padding: 4px 12px; border-radius: 999px; font-weight: 600; }
+
+.matchList { display: flex; flex-direction: column; gap: 16px; }
+
+.matchCard {
+  background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-xl); padding: 1.5rem 2rem;
+  cursor: pointer; transition: all .2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.matchCard:hover { 
+  background: rgba(255, 255, 255, 0.05); 
+  border-color: rgba(16, 185, 129, 0.3); 
+  transform: scale(1.005) translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.matchTop { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+.matchLeague { font-size: 12px; color: var(--text3); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; }
+.confPill { font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.05em; }
+.confHigh { background: rgba(16, 185, 129, 0.1); color: var(--green); border: 1px solid rgba(16, 185, 129, 0.2); }
+.confMed { background: rgba(245, 158, 11, 0.1); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.2); }
+.confLow { background: rgba(239, 68, 68, 0.1); color: var(--red); border: 1px solid rgba(239, 68, 68, 0.2); }
+
+.matchTeams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 2rem; margin-bottom: 1.5rem; }
+.teamBlock { display: flex; flex-direction: column; gap: 8px; }
+.teamRight { align-items: flex-end; }
+.teamName { font-size: 18px; font-weight: 600; color: var(--text); }
+.vsLabel { font-family: var(--font-display); font-size: 26px; color: rgba(255,255,255,0.1); text-align: center; }
+
+.formRow { display: flex; gap: 4px; }
+.formDot {
+  width: 22px; height: 22px; border-radius: 6px;
+  font-size: 11px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.formV { background: rgba(16, 185, 129, 0.15); color: var(--green); }
+.formE { background: rgba(245, 158, 11, 0.15); color: var(--amber); }
+.formD { background: rgba(239, 68, 68, 0.15); color: var(--red); }
+
+.marketsRow { display: flex; gap: 12px; }
+.mktBox { flex: 1; background: rgba(0, 0, 0, 0.2); border-radius: var(--radius-md); padding: 1rem; border: 1px solid rgba(255, 255, 255, 0.03); }
+.mktName { font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; font-weight: 600; }
+.mktPicks { display: flex; gap: 6px; }
+.mktPick {
+  flex: 1; text-align: center; padding: 8px 4px;
+  border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.02); transition: all .2s;
+}
+.mktWinner { background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); }
+.mktPickLabel { display: block; font-size: 10px; color: var(--text2); font-weight: 500; margin-bottom: 2px; }
+.mktPickPct { display: block; font-size: 14px; font-weight: 700; color: var(--text); }
+.mktWinner .mktPickPct { color: var(--green); }
+
+@media (max-width: 1200px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .marketsRow { flex-direction: column; }
+  .matchTeams { gap: 1rem; }
+}
+@media (max-width: 600px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .matchTeams { grid-template-columns: 1fr; gap: 1rem; }
+  .teamRight { align-items: flex-start; }
+  .vsLabel { display: none; }
+  .matchCard { padding: 1.25rem 1.5rem; }
+}

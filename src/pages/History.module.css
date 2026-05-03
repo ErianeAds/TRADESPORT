@@ -1,0 +1,59 @@
+/* src/pages/History.module.css */
+.page { display: flex; flex-direction: column; gap: 1.5rem; }
+.header { display: flex; align-items: center; justify-content: space-between; }
+.title { font-size: 22px; font-weight: 500; color: var(--text); }
+.totalBadge { font-size: 12px; color: var(--text2); background: var(--bg2); padding: 3px 12px; border-radius: 999px; }
+
+.statsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.statCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: .875rem 1rem; }
+.statLabel { font-size: 12px; color: var(--text2); margin-bottom: 4px; }
+.statVal { font-size: 24px; font-weight: 500; }
+.statSub { font-size: 11px; color: var(--text3); margin-top: 3px; }
+
+.chartCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; }
+.cardTitle { font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: 1rem; }
+
+.filtersRow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.filterGroup { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.filterLabel { font-size: 11px; font-weight: 500; color: var(--text3); text-transform: uppercase; letter-spacing: .04em; margin-right: 2px; }
+.pill { padding: 5px 13px; font-size: 12px; font-weight: 500; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--text2); font-family: var(--font); transition: all .12s; }
+.pill:hover { background: var(--bg2); }
+.pillOn { background: var(--green); border-color: var(--green); color: #fff; }
+.filterSep { width: 1px; height: 20px; background: var(--border); }
+
+.tableWrap { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.tableHeader { display: grid; grid-template-columns: 1.5fr 1.5fr 2fr 120px; gap: 12px; padding: .75rem 1.25rem; background: var(--bg2); border-bottom: 1px solid var(--border); }
+.th { font-size: 11px; font-weight: 500; color: var(--text3); text-transform: uppercase; letter-spacing: .04em; }
+
+.tableRow { display: grid; grid-template-columns: 1.5fr 1.5fr 2fr 120px; gap: 12px; padding: .875rem 1.25rem; border-bottom: 1px solid var(--border); align-items: center; transition: background .1s; }
+.tableRow:last-child { border-bottom: none; }
+.tableRow:hover { background: var(--bg); }
+
+.rowGame { font-size: 13px; font-weight: 500; color: var(--text); }
+.rowLeague { font-size: 11px; color: var(--text3); margin-top: 2px; }
+.rowMkts { display: flex; flex-wrap: wrap; gap: 4px; }
+.mktTag { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--bg2); color: var(--text2); }
+.rowBest { font-size: 12px; color: var(--text2); line-height: 1.4; }
+.rowResult {}
+
+.resOk { font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 999px; background: var(--green-light); color: var(--green-text); }
+.resErr { font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 999px; background: var(--red-light); color: var(--red-text); }
+.resPend { font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 999px; background: var(--amber-light); color: var(--amber-text); }
+.resPendActions { display: flex; align-items: center; gap: 4px; }
+.markOk { padding: 3px 8px; font-size: 11px; font-weight: 500; border: 1px solid var(--green); border-radius: var(--radius-sm); background: transparent; color: var(--green); font-family: var(--font); }
+.markOk:hover { background: var(--green-light); }
+.markErr { padding: 3px 8px; font-size: 11px; font-weight: 500; border: 1px solid var(--red); border-radius: var(--radius-sm); background: transparent; color: var(--red); font-family: var(--font); }
+.markErr:hover { background: var(--red-light); }
+
+.loadingState { padding: 2.5rem; text-align: center; color: var(--text2); font-size: 13px; }
+.emptyState { padding: 3rem; text-align: center; color: var(--text2); font-size: 13px; line-height: 1.8; }
+
+@media (max-width: 900px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .tableHeader, .tableRow { grid-template-columns: 1fr 1fr; }
+  .tableHeader .th:nth-child(3), .tableHeader .th:nth-child(4) { display: none; }
+  .tableRow > div:nth-child(3), .tableRow > div:nth-child(4) { display: none; }
+}
+@media (max-width: 600px) {
+  .filtersRow { gap: 6px; }
+}
